@@ -3,7 +3,7 @@
   "version": "1.0.0",
   "description": "Actividad práctica TDD y BDD - Escenario C: bloqueo de cuenta por intentos fallidos",
   "scripts": {
-    "test": "jest --verbose"
+    "test": "jest --verbose --reporters=default"
   },
   "jest": {
     "testEnvironment": "node",

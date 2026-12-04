@@ -1,0 +1,17 @@
+$ npm test   (Paso VERDE: código mínimo en src/bloqueoCuenta.js para que la prueba pase)
+
+PASS tests/unit/calcularBloqueo.test.js
+  calcularBloqueo: bloqueo de cuenta por intentos fallidos
+    √ CP-02: 5 intentos fallidos consecutivos bloquean la cuenta por 15 minutos (2 ms)
+    √ CP-03: 4 intentos fallidos (uno antes del límite) no bloquean la cuenta
+    √ CP-04: con 14 minutos transcurridos la cuenta sigue bloqueada y falta 1 minuto
+    √ CP-05: a los 15 minutos exactos la cuenta se desbloquea
+    √ Límite con decimales: con 14.5 minutos transcurridos faltan 0.5 minutos
+    √ CP-07: un número de intentos negativo lanza un error (16 ms)
+    √ CP-08: minutos transcurridos negativos lanzan un error (1 ms)
+
+Test Suites: 1 passed, 1 total
+Tests:       7 passed, 7 total
+Snapshots:   0 total
+Time:        0.503 s, estimated 1 s
+Ran all test suites.
