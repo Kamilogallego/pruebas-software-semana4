@@ -1,0 +1,20 @@
+{
+  "name": "pruebas-software-semana4",
+  "version": "1.0.0",
+  "description": "Actividad práctica TDD y BDD - Escenario C: bloqueo de cuenta por intentos fallidos",
+  "scripts": {
+    "test": "jest --verbose"
+  },
+  "jest": {
+    "testEnvironment": "node",
+    "testMatch": [
+      "**/tests/unit/**/*.test.js",
+      "**/tests/bdd/**/*.steps.js"
+    ]
+  },
+  "license": "ISC",
+  "devDependencies": {
+    "jest": "^30.5.2",
+    "jest-cucumber": "^4.5.0"
+  }
+}
