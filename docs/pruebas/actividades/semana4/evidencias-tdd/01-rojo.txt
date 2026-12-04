@@ -1,0 +1,21 @@
+$ npm test   (Paso ROJO: la prueba existe pero la función calcularBloqueo aún no)
+
+FAIL tests/unit/calcularBloqueo.test.js
+  ● Test suite failed to run
+
+    Cannot find module '../../src/bloqueoCuenta' from 'tests/unit/calcularBloqueo.test.js'
+
+    > 1 | const { calcularBloqueo } = require('../../src/bloqueoCuenta');
+        |                             ^
+      2 |
+      3 | describe('calcularBloqueo: bloqueo de cuenta por intentos fallidos', () => {
+      4 |   test('CP-02: 5 intentos fallidos consecutivos bloquean la cuenta por 15 minutos', () => {
+
+      at Resolver._throwModNotFoundError (node_modules/jest-resolve/build/index.js:1031:11)
+      at Object.require (tests/unit/calcularBloqueo.test.js:1:29)
+
+Test Suites: 1 failed, 1 total
+Tests:       0 total
+Snapshots:   0 total
+Time:        0.749 s
+Ran all test suites.
