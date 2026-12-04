@@ -1,0 +1,22 @@
+$ npm test   (Fase 3 · BDD: escenarios en Gherkin en español con jest-cucumber)
+
+PASS tests/bdd/bloqueo-de-cuenta.steps.js
+  Bloqueo de cuenta por intentos fallidos
+    √ Una cuenta bloqueada no puede ingresar aunque use la contraseña correcta (3 ms)
+    √ La cuenta puede ingresar cuando termina el tiempo de bloqueo (1 ms)
+
+PASS tests/unit/calcularBloqueo.test.js
+  calcularBloqueo: bloqueo de cuenta por intentos fallidos
+    √ CP-02: 5 intentos fallidos consecutivos bloquean la cuenta por 15 minutos
+    √ CP-03: 4 intentos fallidos (uno antes del límite) no bloquean la cuenta
+    √ CP-04: con 14 minutos transcurridos la cuenta sigue bloqueada y falta 1 minuto
+    √ CP-05: a los 15 minutos exactos la cuenta se desbloquea (1 ms)
+    √ Límite con decimales: con 14.5 minutos transcurridos faltan 0.5 minutos
+    √ CP-07: un número de intentos negativo lanza un error (20 ms)
+    √ CP-08: minutos transcurridos negativos lanzan un error (1 ms)
+
+Test Suites: 2 passed, 2 total
+Tests:       9 passed, 9 total
+Snapshots:   0 total
+Time:        0.715 s, estimated 1 s
+Ran all test suites.
